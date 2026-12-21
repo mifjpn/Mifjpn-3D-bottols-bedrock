@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "bottle3d_splash_potion",
+    "metalness_emissive_roughness": "bottle3d_splash_potion_mer",
+    "normal": "bottle3d_splash_potion_normal"
+  }
+}

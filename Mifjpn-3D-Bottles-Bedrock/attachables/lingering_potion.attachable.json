@@ -1,0 +1,36 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "minecraft:lingering_potion",
+      "materials": {
+        "default": "entity_alphablend",
+        "enchanted": "entity_alphablend"
+      },
+      "textures": {
+        "default": "textures/entity/mifjpn_bottles/bottle3d_lingering_potion",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.mifjpn.bottle_linger"
+      },
+      "animations": {
+        "fp_hold": "animation.mifjpn.bottle.first_person",
+        "tp_hold": "animation.mifjpn.bottle.third_person"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "fp_hold": "c.is_first_person"
+          },
+          {
+            "tp_hold": "!c.is_first_person"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}

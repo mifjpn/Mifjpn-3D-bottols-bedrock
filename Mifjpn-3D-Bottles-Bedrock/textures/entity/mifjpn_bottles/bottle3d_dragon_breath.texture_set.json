@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "bottle3d_dragon_breath",
+    "metalness_emissive_roughness": "bottle3d_dragon_breath_mer",
+    "normal": "bottle3d_dragon_breath_normal"
+  }
+}

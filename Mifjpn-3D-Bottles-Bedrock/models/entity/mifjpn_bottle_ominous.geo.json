@@ -1,0 +1,137 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.mifjpn.bottle_ominous",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [
+          0,
+          0.25,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root_item",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "binding": "q.item_slot_to_bone_name(c.item_slot)"
+        },
+        {
+          "name": "bottle_hull",
+          "parent": "root_item",
+          "pivot": [
+            0,
+            2,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.4,
+                0.0,
+                -2.4
+              ],
+              "size": [
+                4.8,
+                7.2,
+                4.8
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -1.5,
+                7.2,
+                -1.5
+              ],
+              "size": [
+                3.0,
+                2.2,
+                3.0
+              ],
+              "uv": [
+                32,
+                32
+              ]
+            },
+            {
+              "origin": [
+                -2.0,
+                9.0,
+                -2.0
+              ],
+              "size": [
+                4.0,
+                0.9,
+                4.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -1.2,
+                9.6,
+                -1.2
+              ],
+              "size": [
+                2.4,
+                1.5,
+                2.4
+              ],
+              "uv": [
+                32,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "liquid_core",
+          "parent": "bottle_hull",
+          "pivot": [
+            0,
+            2,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.8499999999999999,
+                0.55,
+                -1.8499999999999999
+              ],
+              "size": [
+                3.6999999999999997,
+                5.6,
+                3.6999999999999997
+              ],
+              "uv": [
+                0,
+                32
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
