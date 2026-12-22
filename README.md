@@ -8,8 +8,6 @@
 
 Procedural **3D Attachable Flask Geometries & 128x128 Refractive Crystal PBR Bottle Overlay (`Mifjpn-3D-Bottles-Bedrock.mcpack`)** engineered for **Minecraft Bedrock Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部アセットを使用せず、統合版ネイティブの 3D Attachable ジオメトリ（1人称・3人称の手持ち立体フラスコ全8種）と、128x128 ガラス屈折法線（`_normal`）・発光液体コア（`_mer`）を `NumPy` + `Pillow` から自動合成する、統合版 **Minecraft Bedrock Edition 26.0+** 向けの立体ボトル PBR オーバーレイパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
@@ -28,9 +26,6 @@ Procedural **3D Attachable Flask Geometries & 128x128 Refractive Crystal PBR Bot
 | :--- | :--- |
 | **`Mifjpn-3D-Bottles-Bedrock.mcpack`** | Compiled Bedrock 26.0+ 3D attachable & 128x PBR bottle overlay |
 | `Mifjpn-3D-Bottles-Bedrock/` | Unpacked 3D geometries, attachables, hold animations, PBR textures & `pack_icon.png` |
-| `bottles_solver.py` | Noise perturbation, Gaussian solver & DirectX (`-Y`) normal/MER serializer |
-| `bottles_assets.py` | 3D `.geo.json` / attachable builder, 3D PBR UV atlases, 128x item PBR & trio `pack_icon.png` |
-| `build_bottles_bedrock.py` | Clean build & `.mcpack` packager |
 
 ---
 
